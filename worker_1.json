@@ -1,0 +1,18 @@
+{
+    "id": 1,
+    "name": "camal",
+    "wage": 2200.0,
+    "daily_records": [
+        {
+            "date": "01-12-2026",
+            "type": "نصف",
+            "amount": 1100.0
+        }
+    ],
+    "advances": [
+        {
+            "date": "02-12-2026",
+            "amount": 500.0
+        }
+    ]
+}
